@@ -19,7 +19,10 @@ export const openApiSpec = {
   },
 
   // Keep trailing slash to avoid malformed URL joins in Swagger UI
-  servers: [{ url: 'http://localhost:3000/' }],
+  servers: [
+    { url: 'http://localhost:3000/' },
+    { url: 'https://fitness-itis-final.onrender.com/', description: 'Production server' },
+  ],
 
   tags: [{ name: 'Auth' }, { name: 'Exercises' }, { name: 'Workouts' }, { name: 'Logs' }],
 
